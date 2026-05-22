@@ -1,0 +1,24 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 70) rotate(55) scale(190)">
+      <stop stop-color="#FF6A00" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#0EA5E9" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0B1020" stop-opacity="0.9"/>
+    </radialGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="256" y2="256">
+      <stop stop-color="#1A1C24"/>
+      <stop offset="1" stop-color="#0B0F1A"/>
+    </linearGradient>
+    <filter id="blur" x="-40" y="-40" width="336" height="336" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="128" fill="url(#g2)"/>
+  <circle cx="128" cy="128" r="118" fill="url(#g1)"/>
+  <g filter="url(#blur)" opacity="0.35">
+    <circle cx="86" cy="80" r="48" fill="#FF6A00"/>
+  </g>
+  <circle cx="128" cy="110" r="40" fill="rgba(255,255,255,0.10)"/>
+  <path d="M60 206c10-42 43-66 68-66s58 24 68 66" fill="rgba(255,255,255,0.10)"/>
+</svg>
+
